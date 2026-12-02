@@ -1,0 +1,5 @@
+# compiled output: rustc names binaries after the source file, with no extension
+*
+!*.*
+!*/
+/target
